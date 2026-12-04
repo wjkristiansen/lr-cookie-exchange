@@ -1,0 +1,46 @@
+body {
+    background: #f7f2e7;
+    color: #2a2a2a;
+    font-family: Georgia, serif;
+    line-height: 1.6;
+    margin: 0;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 2rem;
+}
+
+header {
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+h1 {
+    color: #8b0000;
+}
+
+h2 {
+    color: #2f5d32;
+}
+
+.recipe-list li {
+    margin-bottom: .75rem;
+}
+
+a {
+    color: #8b0000;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.recipe {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 0 10px rgba(0,0,0,.12);
+}
